@@ -1,134 +1,60 @@
 [
  {
-  "event": "401879227",
-  "date": "2026-11-28T15:00Z",
-  "home": "Leeds United",
-  "away": "Coventry City",
-  "confirmed": true,
-  "home_xi": [
-   "James Trafford",
-   "Nico Elvedi",
-   "Tarik Muharemovic",
-   "James Justin",
-   "Ao Tanaka",
-   "Ethan Ampadu",
-   "Gabriel Gudmundsson",
-   "Jayden Bogle",
-   "Dominic Calvert-Lewin",
-   "Noah Okafor",
-   "Sean Longstaff"
-  ],
-  "home_bench": [
-   "Lukas Nmecha",
-   "Daniel James",
-   "Joe Rodon",
-   "Brenden Aaronson",
-   "Anton Stach",
-   "Jaka Bijol",
-   "Melvin Bard",
-   "Harry Wilson",
-   "Michael Zetterer"
-  ],
-  "home_formation": "3-4-2-1",
-  "away_xi": [
-   "Carl Rushworth",
-   "Bobby Thomas",
-   "Gustavo Hamer",
-   "Ethan Pinnock",
-   "Frank Onyeka",
-   "Tatsuhiro Sakamoto",
-   "Stephen Mfuni",
-   "Milan van Ewijk",
-   "Sidiki Cherif",
-   "Jay Da Silva",
-   "Jack Rudoni"
-  ],
-  "away_bench": [
-   "Ephron Mason-Clark",
-   "Ellis Simms",
-   "Joel Latibeaudiere",
-   "Daniel Bentley",
-   "Matt Grimes",
-   "Victor Torp",
-   "Brandon Thomas-Asante",
-   "Yann Gboho",
-   "Kaine Kesler Hayden"
-  ],
-  "away_formation": "3-4-2-1",
-  "referee": null
- },
- {
-  "event": "401879226",
-  "date": "2026-11-28T15:00Z",
-  "home": "Manchester United",
-  "away": "Brentford",
-  "confirmed": true,
-  "home_xi": [
-   "Senne Lammens",
-   "Harry Maguire",
-   "Leny Yoro",
-   "Lisandro Martínez",
-   "Diogo Dalot",
-   "Youri Tielemans",
-   "Kobbie Mainoo",
-   "Bruno Fernandes",
-   "Amad Diallo",
-   "Patrick Dorgu",
-   "Joshua Zirkzee"
-  ],
-  "home_bench": [
-   "Bryan Mbeumo",
-   "Luke Shaw",
-   "Matheus Cunha",
-   "Mason Mount",
-   "Noussair Mazraoui",
-   "Karl Darlow",
-   "Shea Lacey",
-   "Matthijs de Ligt",
-   "Andrey Santos"
-  ],
-  "home_formation": "4-2-3-1",
-  "away_xi": [
-   "Caoimhín Kelleher",
-   "Sepp van den Berg",
-   "Michael Kayode",
-   "Kristoffer Ajer",
-   "Keane Lewis-Potter",
-   "Mikkel Damsgaard",
-   "Jaidon Anthony",
-   "Mamadou Sangare",
-   "Vitaly Janelt",
-   "Dango Ouattara",
-   "Callum Wilson"
-  ],
-  "away_bench": [
-   "Jannik Schuster",
-   "Benjamin Fredrick",
-   "Mathias Jensen",
-   "Gustavo Nunes",
-   "Josh Dasilva",
-   "Fábio Carvalho",
-   "Kevin Schade",
-   "El Hadji Malick Diouf",
-   "Hákon Valdimarsson"
-  ],
-  "away_formation": "4-2-3-1",
-  "referee": null
- },
- {
-  "event": "401878752",
-  "date": "2026-11-28T17:30Z",
-  "home": "Ipswich Town",
-  "away": "Aston Villa",
-  "confirmed": false,
-  "referee": null
- },
- {
   "event": "401879229",
   "date": "2026-11-29T12:00Z",
   "home": "Everton",
   "away": "Liverpool",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Jordan Pickford",
+   "Jarrad Branthwaite",
+   "Michael Keane",
+   "Vitaliy Mykolenko",
+   "Jake O'Brien",
+   "Kiernan Dewsbury-Hall",
+   "James Garner",
+   "Hayden Hackney",
+   "Thierno Barry",
+   "Jack Grealish",
+   "Tyler Dibling"
+  ],
+  "home_bench": [
+   "Merlin Röhl",
+   "Tyrique George",
+   "Brennan Johnson",
+   "Tom King",
+   "Mark Travers",
+   "Ainsley Maitland-Niles",
+   "Charly Alcaraz",
+   "Braiden Graham",
+   "Harrison Armstrong"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "Alisson Becker",
+   "Virgil van Dijk",
+   "Jérémy Jacquet",
+   "Milos Kerkez",
+   "Jeremie Frimpong",
+   "Florian Wirtz",
+   "Alexis Mac Allister",
+   "Dominik Szoboszlai",
+   "Alexander Isak",
+   "Bradley Barcola",
+   "Rio Ngumoha"
+  ],
+  "away_bench": [
+   "Víctor Muñoz",
+   "Kostas Tsimikas",
+   "Federico Chiesa",
+   "Lewis Koumas",
+   "Trey Nyoni",
+   "James McConnell",
+   "Giorgi Mamardashvili",
+   "Ronald Araujo",
+   "Joe Gomez"
+  ],
+  "away_formation": "4-2-3-1",
   "referee": null
  },
  {
@@ -136,7 +62,57 @@
   "date": "2026-11-29T14:05Z",
   "home": "Brighton & Hove Albion",
   "away": "Newcastle United",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Bart Verbruggen",
+   "Michael Svoboda",
+   "Luka Vuskovic",
+   "Olivier Boscagli",
+   "Ferdi Kadioglu",
+   "Yasin Ayari",
+   "Chema Andrés",
+   "Pascal Gross",
+   "Georginio Rutter",
+   "Maxim De Cuyper",
+   "Diego Gómez"
+  ],
+  "home_bench": [
+   "Jack Hinshelwood",
+   "Pascal Struijk",
+   "Jason Steele",
+   "Charalambos Kostoulas",
+   "Jaouen Hadjam",
+   "Mats Wieffer",
+   "Ibrahim Osman",
+   "Yankuba Minteh",
+   "Femi Azeez"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "Lukás Hornícek",
+   "Dan Burn",
+   "Malick Thiaw",
+   "Lewis Hall",
+   "Tino Livramento",
+   "Joe Willock",
+   "Jacob Ramsey",
+   "Lewis Miley",
+   "William Osula",
+   "Harvey Barnes",
+   "Anthony Elanga"
+  ],
+  "away_bench": [
+   "Sven Botman",
+   "Nico González",
+   "Amar Dedic",
+   "Yoane Wissa",
+   "Jacob Murphy",
+   "Nick Pope",
+   "Fabian Schär",
+   "Aladji Bamba",
+   "Bazoumana Touré"
+  ],
+  "away_formation": "4-2-3-1",
   "referee": null
  },
  {
@@ -144,7 +120,57 @@
   "date": "2026-11-29T14:05Z",
   "home": "Crystal Palace",
   "away": "Hull City",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Dean Henderson",
+   "Chris Richards",
+   "Axel Disasi",
+   "Tyrick Mitchell",
+   "Óscar Mingueza",
+   "Daichi Kamada",
+   "Adam Wharton",
+   "Jefferson Lerma",
+   "Jørgen Strand Larsen",
+   "Evann Guessand",
+   "Dwight McNeil"
+  ],
+  "home_bench": [
+   "Jaydee Canvot",
+   "Quinten Timber",
+   "Ben Chilwell",
+   "Will Hughes",
+   "Zavier Gozo",
+   "Eddie Nketiah",
+   "Walter Benítez",
+   "Anan Khalaili",
+   "Darío Osorio"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "Konstantinos Tzolakis",
+   "John Egan",
+   "Nobel Mendy",
+   "Semi Ajayi",
+   "Elliot Stroud",
+   "Brooke Norton-Cuffy",
+   "Regan Slater",
+   "Lucas Gourna-Douath",
+   "Sorba Thomas",
+   "Mohamed Belloumi",
+   "Oliver McBurnie"
+  ],
+  "away_bench": [
+   "Christos Mouzakitis",
+   "Ilyas Ansah",
+   "Mohamed-Ali Cho",
+   "Jack Butland",
+   "Jens Hjerto Dahl",
+   "Ryan Giles",
+   "Matt Crooks",
+   "Paddy McNair",
+   "Lucas Herrington"
+  ],
+  "away_formation": "5-4-1",
   "referee": null
  },
  {
@@ -152,7 +178,57 @@
   "date": "2026-11-29T14:05Z",
   "home": "Fulham",
   "away": "AFC Bournemouth",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Bernd Leno",
+   "Calvin Bassey",
+   "David Affengruber",
+   "Ryan Sessegnon",
+   "Kenny Tete",
+   "Josh King",
+   "Shea Charles",
+   "Sander Berge",
+   "Rodrigo Muniz",
+   "Alex Iwobi",
+   "Gonzalo García"
+  ],
+  "home_bench": [
+   "Dino Kaiser",
+   "Timothy Castagne",
+   "Tom Cairney",
+   "Manuel Ángel",
+   "Hugo Larsson",
+   "Antonee Robinson",
+   "César Palacios",
+   "Kevin",
+   "Jorge Cuenca"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "Djordje Petrovic",
+   "António Silva",
+   "James Hill",
+   "Adrien Truffert",
+   "Adam Smith",
+   "Junior Kroupi",
+   "Ryan Christie",
+   "Tyler Adams",
+   "Evanilson",
+   "Marcus Tavernier",
+   "Rayan"
+  ],
+  "away_bench": [
+   "Bafodé Diakité",
+   "Julio Soler",
+   "Michele Di Gregorio",
+   "David Brooks",
+   "Alex Scott",
+   "Álvaro Rodríguez",
+   "Amine Adli",
+   "Justin Kluivert",
+   "Lewis Cook"
+  ],
+  "away_formation": "4-2-3-1",
   "referee": null
  },
  {
@@ -160,7 +236,57 @@
   "date": "2026-11-29T14:05Z",
   "home": "Sunderland",
   "away": "Tottenham Hotspur",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Robin Roefs",
+   "Luke O'Nien",
+   "Nordi Mukiele",
+   "Reinildo Mandava",
+   "Thomas Meunier",
+   "Enzo Le Fée",
+   "Noah Sadiki",
+   "Jules Ahoka",
+   "Wilson Isidor",
+   "Chemsdine Talbi",
+   "Trai Hume"
+  ],
+  "home_bench": [
+   "Tom Proctor",
+   "Juan Angulo",
+   "Malick Fofana",
+   "Tymur Tutierov",
+   "Chris Rigg",
+   "Dayann Methalie",
+   "Nilson Angulo",
+   "Melker Ellborg",
+   "Jocelin Ta Bi"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "Antonín Kinsky",
+   "Micky van de Ven",
+   "Jan Paul van Hecke",
+   "Andy Robertson",
+   "Archie Gray",
+   "James Maddison",
+   "Rodrigo Bentancur",
+   "Sandro Tonali",
+   "Dominic Solanke",
+   "Omar Marmoush",
+   "Mohammed Kudus"
+  ],
+  "away_bench": [
+   "Martin Dúbravka",
+   "Ben Davies",
+   "Dejan Kulusevski",
+   "Pedro Porro",
+   "Conor Gallagher",
+   "Marcos Senesi",
+   "Luca Williams-Barnett",
+   "Mateus Fernandes",
+   "Destiny Udogie"
+  ],
+  "away_formation": "4-2-3-1",
   "referee": null
  },
  {
@@ -176,6 +302,70 @@
   "date": "2026-12-01T20:00Z",
   "home": "Coventry City",
   "away": "Ipswich Town",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879222",
+  "date": "2026-12-02T19:30Z",
+  "home": "Chelsea",
+  "away": "Crystal Palace",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879220",
+  "date": "2026-12-02T19:30Z",
+  "home": "Hull City",
+  "away": "Nottingham Forest",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879219",
+  "date": "2026-12-02T19:30Z",
+  "home": "Liverpool",
+  "away": "Sunderland",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879218",
+  "date": "2026-12-02T19:30Z",
+  "home": "Manchester City",
+  "away": "Leeds United",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879223",
+  "date": "2026-12-02T20:15Z",
+  "home": "AFC Bournemouth",
+  "away": "Brighton & Hove Albion",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401878751",
+  "date": "2026-12-02T20:15Z",
+  "home": "Aston Villa",
+  "away": "Everton",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401878750",
+  "date": "2026-12-02T20:15Z",
+  "home": "Brentford",
+  "away": "Arsenal",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879217",
+  "date": "2026-12-02T20:15Z",
+  "home": "Newcastle United",
+  "away": "Manchester United",
   "confirmed": false,
   "referee": null
  }
