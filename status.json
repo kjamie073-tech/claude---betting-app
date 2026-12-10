@@ -2,7 +2,7 @@
   "sources": {
     "football-data": {
       "ok": true,
-      "updated_at": "2026-12-09T19:03:52+00:00",
+      "updated_at": "2026-12-10T20:58:10+00:00",
       "written": [
         "E0_2627.csv",
         "E1_2627.csv",
@@ -12,13 +12,13 @@
     },
     "understat": {
       "ok": false,
-      "failed_at": "2026-12-09T19:03:55+00:00",
+      "failed_at": "2026-12-10T20:58:13+00:00",
       "error": "ValueError: datesData not found in page",
       "last_success": "2026-11-01T05:58:48+00:00"
     },
     "fpl": {
       "ok": true,
-      "updated_at": "2026-12-09T19:03:57+00:00",
+      "updated_at": "2026-12-10T20:58:14+00:00",
       "season": 2026,
       "players": 679,
       "history_rows": 6447,
@@ -26,8 +26,8 @@
     },
     "espn": {
       "ok": true,
-      "updated_at": "2026-12-09T19:05:52+00:00",
-      "matches_fetched": 27,
+      "updated_at": "2026-12-10T20:59:38+00:00",
+      "matches_fetched": 43,
       "failures": [],
       "competitions_failed": {}
     },
@@ -39,11 +39,11 @@
     },
     "lineups": {
       "ok": true,
-      "updated_at": "2026-12-09T19:06:27+00:00",
-      "matches": 4,
+      "updated_at": "2026-12-10T21:00:21+00:00",
+      "matches": 9,
       "confirmed": 0,
       "failures": []
     }
   },
-  "updated_at": "2026-12-09T19:06:27+00:00"
+  "updated_at": "2026-12-10T21:00:23+00:00"
 }
