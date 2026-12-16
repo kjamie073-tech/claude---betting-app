@@ -1,60 +1,42 @@
 [
  {
-  "event": "401879205",
-  "date": "2026-12-14T20:00Z",
-  "home": "Hull City",
+  "event": "401879203",
+  "date": "2026-12-19T12:30Z",
+  "home": "Brentford",
+  "away": "Newcastle United",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401878740",
+  "date": "2026-12-19T15:00Z",
+  "home": "AFC Bournemouth",
+  "away": "Coventry City",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879201",
+  "date": "2026-12-19T15:00Z",
+  "home": "Leeds United",
+  "away": "Fulham",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879199",
+  "date": "2026-12-19T15:00Z",
+  "home": "Manchester City",
+  "away": "Hull City",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879200",
+  "date": "2026-12-19T17:30Z",
+  "home": "Liverpool",
   "away": "Tottenham Hotspur",
-  "confirmed": true,
-  "home_xi": [
-   "Konstantinos Tzolakis",
-   "John Egan",
-   "Nobel Mendy",
-   "Semi Ajayi",
-   "Ryan Giles",
-   "Lewie Coyle",
-   "Lucas Gourna-Douath",
-   "Regan Slater",
-   "Matt Crooks",
-   "Sorba Thomas",
-   "Oliver McBurnie"
-  ],
-  "home_bench": [
-   "Brooke Norton-Cuffy",
-   "Jens Hjerto Dahl",
-   "Joe Gelhardt",
-   "Ilyas Ansah",
-   "Mohamed-Ali Cho",
-   "Lucas Herrington",
-   "Charlie Hughes",
-   "Mohamed Belloumi",
-   "Jack Butland"
-  ],
-  "home_formation": "5-3-2",
-  "away_xi": [
-   "Antonín Kinsky",
-   "Micky van de Ven",
-   "Tosin Adarabioyo",
-   "Andy Robertson",
-   "Pedro Porro",
-   "James Maddison",
-   "Rodrigo Bentancur",
-   "Archie Gray",
-   "Dominic Solanke",
-   "Luca Williams-Barnett",
-   "Mohammed Kudus"
-  ],
-  "away_bench": [
-   "Luca Gunter",
-   "Lucas Bergvall",
-   "Destiny Udogie",
-   "Mathys Tel",
-   "Dejan Kulusevski",
-   "Mateus Fernandes",
-   "Omar Marmoush",
-   "Conor Gallagher",
-   "Marcos Senesi"
-  ],
-  "away_formation": "4-2-3-1",
+  "confirmed": false,
   "referee": null
  }
 ]
