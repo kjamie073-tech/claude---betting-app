@@ -4,7 +4,57 @@
   "date": "2026-12-26T12:30Z",
   "home": "Aston Villa",
   "away": "Leeds United",
-  "confirmed": false,
+  "confirmed": true,
+  "home_xi": [
+   "Zion Suzuki",
+   "Ian Maatsen",
+   "Matty Cash",
+   "Taylor Harwood-Bellis",
+   "Tyrone Mings",
+   "Emiliano Buendía",
+   "Johan Manzambi",
+   "Boubacar Kamara",
+   "John McGinn",
+   "Ross Barkley",
+   "Nicolas Jackson"
+  ],
+  "home_bench": [
+   "George Hemmings",
+   "Brian Madjo",
+   "Aaron Wan-Bissaka",
+   "Marco Bizot",
+   "Pau Torres",
+   "Lamare Bogarde",
+   "Modou Cissé",
+   "Matteo Ruggeri",
+   "Ibrahim Mbaye"
+  ],
+  "home_formation": "4-2-3-1",
+  "away_xi": [
+   "James Trafford",
+   "Nico Elvedi",
+   "Tarik Muharemovic",
+   "James Justin",
+   "Harry Wilson",
+   "Ilia Gruev",
+   "Ao Tanaka",
+   "Sean Longstaff",
+   "Jayden Bogle",
+   "Melvin Bard",
+   "Dominic Calvert-Lewin"
+  ],
+  "away_bench": [
+   "Daniel James",
+   "Callum Mills",
+   "Michael Zetterer",
+   "Jaka Bijol",
+   "Lukas Nmecha",
+   "Joe Rodon",
+   "Alfie Cresswell",
+   "Jean-Mattéo Bahoya",
+   "Noah Okafor"
+  ],
+  "away_formation": "3-4-2-1",
   "referee": null
  },
  {
@@ -76,6 +126,30 @@
   "date": "2026-12-27T19:00Z",
   "home": "Crystal Palace",
   "away": "Arsenal",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879190",
+  "date": "2026-12-29T19:30Z",
+  "home": "Hull City",
+  "away": "Leeds United",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879186",
+  "date": "2026-12-29T19:30Z",
+  "home": "Tottenham Hotspur",
+  "away": "Brighton & Hove Albion",
+  "confirmed": false,
+  "referee": null
+ },
+ {
+  "event": "401879192",
+  "date": "2026-12-29T20:15Z",
+  "home": "Everton",
+  "away": "Manchester City",
   "confirmed": false,
   "referee": null
  }
